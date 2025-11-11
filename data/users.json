@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "d24adeef-a710-4ccc-bb55-4597532df5b0",
+      "username": "hiro",
+      "passwordHash": "$2a$10$5G7bGLp/qiGpaK4imuYrweHmZ1jfgnA31OQ7sHILCAxDAyptgyRZa",
+      "role": "owner",
+      "createdAt": "2025-11-09T19:44:44.753Z"
+    }
+  ]
+}

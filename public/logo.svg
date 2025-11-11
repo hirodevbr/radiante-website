@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" rx="28" fill="#0F1318"/>
+  <g filter="url(#f1)">
+    <path d="M52 140L100 40L148 140H126L100 88L74 140H52Z" fill="#FF4655"/>
+  </g>
+  <path d="M60 148H140" stroke="#00E5C3" stroke-width="6" stroke-linecap="round"/>
+  <defs>
+    <filter id="f1" x="36" y="24" width="144" height="132" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.8"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+</svg>
+
+

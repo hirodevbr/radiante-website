@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--bg: theme(colors.radiante.bg);
+	--card: theme(colors.radiante.card);
+	--primary: theme(colors.radiante.primary);
+	--secondary: theme(colors.radiante.secondary);
+	--muted: theme(colors.radiante.muted);
+}
+
+html,
+body {
+	height: 100%;
+}
+
+body {
+	background-color: var(--bg);
+	color: white;
+	background-image: linear-gradient(to bottom, rgba(255, 70, 85, 0.04), transparent 30%),
+		linear-gradient(to right, rgba(0, 229, 195, 0.05), transparent 30%),
+		radial-gradient(600px at 80% -10%, rgba(255, 70, 85, 0.35), transparent 60%),
+		radial-gradient(600px at 10% 110%, rgba(0, 229, 195, 0.35), transparent 60%),
+		theme(backgroundImage.grid);
+	background-size:
+		auto,
+		auto,
+		auto,
+		auto,
+		14px 14px;
+}
+
+.container-radiante {
+	@apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.glass {
+	@apply bg-[rgba(255,255,255,0.03)] backdrop-blur-xl border border-white/10;
+}
+
+a {
+	@apply text-[color:var(--secondary)] hover:text-white transition-colors;
+}
+
+/* Typography scale */
+h1 { @apply text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight; }
+h2 { @apply text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight; }
+h3 { @apply text-xl sm:text-2xl font-semibold; }
+p  { @apply text-base text-white/80 leading-relaxed; }
+
+/* UI utilities */
+.btn {
+	@apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 font-semibold transition-colors;
+}
+.btn-primary {
+	@apply btn bg-[color:var(--primary)] text-white hover:brightness-110 shadow-neon;
+}
+.btn-outline {
+	@apply btn border border-white/15 text-white/90 hover:bg-white/10;
+}
+.btn-ghost {
+	@apply btn text-white/80 hover:text-white hover:bg-white/5;
+}
+.input, .select, .textarea {
+	@apply w-full rounded-md bg-white/5 border border-white/10 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-radiante-secondary/50;
+}
+.card {
+	@apply rounded-xl glass p-6;
+}
+.badge {
+	@apply rounded-full px-2 py-0.5 text-[10px] uppercase tracking-wider bg-white/10 border border-white/15;
+}
+.section-title {
+	@apply text-white font-extrabold;
+}
+.subtle {
+	@apply text-white/70;
+}
+
+/* HUD accents */
+.hud {
+	position: relative;
+	border-radius: 14px;
+}
+.hud::before,
+.hud::after {
+	content: '';
+	position: absolute;
+	width: 54px;
+	height: 14px;
+	border-top: 1px solid rgba(255,255,255,0.16);
+	border-left: 1px solid rgba(255,255,255,0.16);
+	border-right: none;
+	border-bottom: none;
+	border-top-left-radius: 10px;
+}
+.hud::before {
+	top: 10px;
+	left: 10px;
+}
+.hud::after {
+	bottom: 10px;
+	right: 10px;
+	transform: rotate(180deg);
+}
+
+
